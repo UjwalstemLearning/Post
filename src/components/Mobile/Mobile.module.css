@@ -1,0 +1,178 @@
+
+
+
+  .gamified {
+                height: 100%;
+                width: 100%;
+                padding: 0 10px 10px 10px;
+                overflow-y: scroll;
+
+                .post {
+                    margin-top: 10px;
+                    border: 1px solid rgb(255, 174, 0);
+                    width: 100%;
+                    min-height: 26vw;
+                    display: grid;
+                    gap: 10px;
+                    padding: 15px 5px 5px 5px;
+                    border-radius: 10px;
+
+                    .questionCont {
+                        background-color: #eae7ea;
+                        /* border: 1px solid; */
+                        width: 100%;
+                        border-radius: 10px;
+                        display: grid;
+                        gap: 10px;
+
+                        .coverImg {
+                            position: relative;
+                            width: 100%;
+                            height: 150px;
+
+                            span {
+                                border: 1px solid rgba(0, 0, 0, 0.142);
+                                position: absolute;
+                                top: -10px;
+                                left: 10px;
+                                background-color: #fff;
+
+                                font-size: 0.8vw;
+                                padding: 1px 10px;
+                                border-radius: 50px;
+                            }
+
+                            img {
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                                object-position: top;
+                                border-radius: 10px;
+                            }
+
+
+                        }
+
+                        .question {
+                            /* border: 1px solid; */
+                            display: grid;
+                            gap: 10px;
+                            padding: 5px;
+
+                            div {
+                                font-size: 0.8vw;
+
+                                span {
+                                    font-weight: bold;
+                                }
+                            }
+                        }
+
+
+                    }
+
+                    .answerCont {
+                        /* border: 1px solid; */
+                        width: 100%;
+                        border-radius: 10px;
+                        display: grid;
+                        gap: 10px;
+
+                        button {
+                            border: none;
+                            background-color: #eae7ea;
+                            display: flex;
+                            align-items: center;
+                            justify-content: flex-start;
+                            gap: 10px;
+                            border-radius: 10px;
+                            padding: 5px;
+                            cursor: pointer;
+
+                            span {
+                                border: 1px solid;
+                                padding: 2px 6px;
+                                border-radius: 50px;
+                                font-size: 0.8vw;
+                            }
+
+                            p {
+                                font-size: 0.8vw;
+                            }
+                        }
+                    }
+
+                    .correct {
+                        background-color: #22c55e !important;
+                        color: white;
+                    }
+
+                    .wrong {
+                        background-color: #ef4444 !important;
+                        color: white;
+                    }
+
+                    .disabled {
+                        opacity: 0.6;
+                    }
+
+                    .explanationCont {
+                        background-color: #eae7ea;
+                        border-radius: 10px;
+                        /* padding: 10px; */
+
+                        .coverImg {
+                            position: relative;
+                            width: 100%;
+                            height: 150px;
+                            /* margin-bottom: %; */
+
+                            span {
+                                border: 1px solid rgba(0, 0, 0, 0.142);
+                                position: absolute;
+                                top: -10px;
+                                left: 10px;
+                                background-color: #fff;
+
+                                font-size: 0.8vw;
+                                padding: 1px 10px;
+                                border-radius: 50px;
+                            }
+
+                            img {
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                                border-radius: 10px;
+                            }
+
+
+                        }
+
+                        .explanation{
+                            /* border: 1px solid; */
+                            padding: 10px;
+                        }
+                    }
+                }
+            }
+
+            .gamified::-webkit-scrollbar {
+                display: none;
+            }
+
+            .back{
+  height: 1.1vw;
+  width: 1.1vw;
+  border: none;
+  background-color: transparent;
+  
+  img{
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.back:hover{
+  cursor: pointer;
+}

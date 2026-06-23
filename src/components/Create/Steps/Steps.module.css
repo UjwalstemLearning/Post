@@ -1,0 +1,155 @@
+.step{
+    display: grid;
+    gap: 20px;
+    
+  .heading{
+    margin-bottom: 5px;
+    h2{
+        font-size: 20px;
+        font-weight: 600;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+   
+}
+
+
+}
+
+
+/* SUBJECT */
+ .subBut{
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+   button{
+    width: 45%;
+    height: 2.5vw;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    /* border: 1px solid; */
+    background-color: #f3f8ff;;
+    /* background-color: transparent; */
+    border-radius: 400px;   
+    color: #1E90FF;
+    font-weight: 600;
+   }
+   .selected{
+    background-color: #1E90FF;
+    color: white;
+   }
+}
+
+
+.uploadBox {
+  width: 100%;
+  height: 180px;
+  border: 2px solid #89bef4;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: #f3f8ff;
+  color: #1E90FF;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+
+.fileInput {
+  display: none;
+}
+
+.previewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.textarea{
+  width: 100%;
+  height: 150px;
+  border: 2px solid #89bef4;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+}
+
+.input{
+  width: 100%;
+  height: 2.5vw;
+  border: 2px solid #89bef4;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.option{
+    display: grid;
+    gap: 20px;
+    
+   .optionPart{
+    /* border: 2px solid #89bef4; */
+    display: grid;
+    gap: 10px;
+     h3{
+        font-size: 18px;
+        font-weight: 600;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+}
+}
+
+.rightOption {
+  display: grid;
+  gap: 10px;
+}
+
+.rightOption h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.rightOptionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.rightOptionBox {
+  height: 45px;
+  border: 2px solid #89bef4;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #1E90FF;
+  font-weight: 600;
+  background-color: #f3f8ff;
+}
+
+.rightOptionBox input {
+  display: none;
+}
+
+.selectedRightOption {
+  background-color: #1E90FF;
+  color: white;
+  border-color: #1E90FF;
+}
+
+.error {
+  color: #e53935;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
